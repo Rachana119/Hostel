@@ -37,7 +37,7 @@ To deploy this project follow these steps:
 
 
 ## 🛠 Skills
-HTML, CSS, JavaScript, React, PHP, MySQL, NodeJS, ExpressJS, MongoDB
+HTML, CSS, JavaScript, React, PHP, MySQL, NodeJS, ExpressJS, MongoDB.
 
 
 
